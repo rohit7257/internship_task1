@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basics of Web Development</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #333333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+    
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            color: #0056b3;
+            margin-bottom: 5px;
+            font-size: 1.8rem;
+        }
+
+        h2 {
+            color: #2c3e50;
+            border-left: 4px solid #0056b3;
+            padding-left: 10px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        h3 {
+            color: #444444;
+            margin-top: 20px;
+            font-size: 1.1rem;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+        code {
+            background-color: #f0f0f0;
+            color: #d63384;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+        figure {
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        figure img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 6px;
+            border: 1px solid #ddd;
+        }
+
+        figcaption {
+            font-size: 0.85rem;
+            color: #666666;
+            margin-top: 8px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        a {
+            color: #0056b3;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s ease-in-out;
+        }
+
+        a:hover {
+            color: #003366;
+            text-decoration: underline;
+        }
+
+        /* Added Styling for JavaScript Interactivity Section */
+        .js-container {
+            background-color: #f8fafc;
+            border: 1px dashed #0056b3;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .js-btn {
+            background-color: #0056b3;
+            color: #ffffff;
+            font-size: 1rem;
+            font-weight: 600;
+            padding: 12px 28px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 86, 179, 0.2);
+            transition: all 0.2s ease-in-out;
+        }
+
+        .js-btn:hover {
+            background-color: #003366;
+            box-shadow: 0 6px 12px rgba(0, 86, 179, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .js-btn:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 4px rgba(0, 86, 179, 0.2);
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 15px;
+            border-top: 1px solid #eeeeee;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #777777;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+    
+        <header>
+            <h1>Task-1 Understand basic HTML elements and structure.</h1>
+        </header>
+
+        <main>
+            <section>
+                <h2>1. Project Overview</h2>
+                <p>
+                    Welcome to Task 1 of my Web Development ! 
+                    In this phase, I applied Cascading Style Sheets (CSS) to transform the unstyled 
+                    HTML layout into a modern, responsive document.
+                </p>
+                
+                <h3>Implemented CSS Features:</h3>
+                <p>
+                    I added background and text <strong>colors</strong>, custom clean <strong>fonts</strong>, 
+                    balanced padding and margins for <strong>spacing</strong>, and used a centered container 
+                    for optimized <strong>layout adjustments</strong>.
+                </p>
+            </section>
+
+
+            <section>
+                <h2>2. Featured Image</h2>
+                <p>
+                    The image below includes adjusted borders, subtle shadows, and responsive sizing rules using CSS.
+                </p>
+
+                <figure>
+                    <img src="https://picsum.photos/600/320" alt="Sample project background image">
+                    <figcaption>Figure 1: Styled image with responsive widths and rounded borders.</figcaption>
+                </figure>
+            </section>
+
+            <section>
+                <h2>3. Resources & Links</h2>
+                <p>
+                    Below are the CSS reference guides used during this task:
+                </p>
+
+                <ul>
+                    <li>
+                        <a href="https://github.com/rohit7257" target="_blank" rel="noopener noreferrer">
+                            Click Here to visit Github Profile
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/in/rohit-r23/" target="_blank" rel="noopener noreferrer">
+                            Click here to visit my linkedin Profile
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+          
+            <section>
+                <h2>4. JavaScript</h2>
+                <p>Click the button below to test JavaScript DOM interactivity:</p>
+                <div class="js-container">
+                    <button class="js-btn" onclick="alert('Your task Submitted successfully.')">Click Here to submit Task 1</button>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p><strong>Submitted by:</strong> Rohit Kumar</p>
+            <p>&copy; 2026 Web Development Internship Program</p>
+        </footer>
+    </div>
+
+</body>
+</html>
